@@ -22,3 +22,6 @@ The top of this file (perhaps after some CSS comments), declare the XUL namespac
 Here are a few tweaks that I can't live without:
 * [[Bookmark toolbar - Hide bookmark names or icons]] on the bookmark toolbar
 * [[Multi-row tabs]]
+
+See also
+* [My userscripts](https://github.com/adamhotep/userscripts) (requires Greasemonkey or Tampermonkey, etc)
