@@ -20,6 +20,5 @@ The top of this file (perhaps after some CSS comments), declare the XUL namespac
 ```
 
 Here are a few tweaks that I can't live without:
-* [[Hide bookmark names]] on the bookmark toolbar (only when the name *starts* with a space)
-* [[Hide bookmark icons]] on the bookmark toolbar (only when the name *ends* with a space)
+* [[Bookmark toolbar Hide bookmark names or icons]] on the bookmark toolbar
 * [[Multi-row tabs]]
