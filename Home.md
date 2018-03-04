@@ -3,11 +3,14 @@ Welcome.
 For now, the tweaks will live here on this wiki and will be divided topically.
 
 Firefox profiles live in different places based on your operating system (see also the [official documentation](https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data#w_finding-your-profile-without-opening-firefox)).
-* Linux: `~/.mozilla/firefox/{RANDOM}.{PROFILENAME}/`
-* Mac OS: `~/Library/Application Support/Mozilla/Firefox/Profiles/{RANDOM}.{PROFILENAME}/`
-* Windows: `C:\Users\{USERNAME}\AppData\Roaming\Mozilla\Firefox\Profiles\{RANDOM}.{PROFILENAME}\`
+* Linux: `~/.mozilla/firefox/`
+* Mac OS: `~/Library/Application Support/Mozilla/Firefox/Profiles/`
+* Windows: `C:\Users\{USERNAME}\AppData\Roaming\Mozilla\Firefox\Profiles\`
 
-Within your profile directory, create a `chrome` subdirectory and in it, a `userChrome.css` file.
+The profile directory is contained in the above directory and is named with a random 8-character string, a dot, and then the profile name, such as `mjao7jgs.default`.  Go there and create a sub-directory called `chrome` (which may already exist) and within that, a `userChrome.css` file (which may already exist).
+
+For example, on Linux, this file might be:\
+`/home/adamhotep/.mozilla/firefox/mjao7jgs.default/chrome/userChrome.css`
 
 The top of this file (perhaps after some CSS comments), declare the XUL namespace:
 
