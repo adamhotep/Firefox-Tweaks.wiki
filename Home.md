@@ -23,5 +23,6 @@ Here are a few tweaks that I can't live without:
 * [[Bookmark toolbar tweaks]] on the bookmark toolbar
 * [[Multi-row tabs]]
 
-See also
-* [My userscripts](https://github.com/adamhotep/userscripts) (requires Greasemonkey or Tampermonkey, etc)
+More information:
+* [[How to edit userChrome.css live]]
+* See also [my userscripts](https://github.com/adamhotep/userscripts) (requires Greasemonkey or Tampermonkey, etc)
