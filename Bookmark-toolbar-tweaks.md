@@ -25,10 +25,10 @@ Since the trailing space character is technically visible (it adds space after t
 Another lost functionality in Firefox Quantum is the ability to have an add-on change the icon of a bookmark or bookmark folder.  The above styles allow removing the text or using an emoji in place of the icon, but they can't specify custom icons.  Here's how to do that:
 
 ```css
-/* bookmark icon definitions {{{ */
+/* bookmark icon definitions */
 :root {
-  --ico-firefox: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAZdEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIEdJTVBXgQ4XAAAACXBIWXMAAA1hAAAN/wHT5sW6AAACE1BMVEXcOtquVhD/oQAJ7/H98QD/AH//dQD1pwDphAANlJj/7wDo+f//qADXuCgV9Ov/UQCELwBWKQCNIACLPwGTPwD/TQDXPwCMbkq7Yxl2MwC4bSaeYjDSdimtaSz83QK8bBOzdlcC+/0ovMb/cQCoSADqYQBGa31UboDy1w0J7fX/43xokqvdhSW3RwTASAPbdR2fVxLUYRfEXRXQexO1VATdeiTdjxrmbBG3OwLVfhfMcyTDUBPwezDmfx7rhCTnhSDrjRu1NQ2fWCTYiRagdjzXgDa6YhS7XjcxRGZcMDY5ZKCPcSp2we1BYImewvjj2Y2YMACDMAWwTAHTWCTQZTvZiCe3WhXRcBPcfh3SbCjxhiewcjfrlirTchfEcSHPUAq/Tg6sKwDSiymeFgB6HgBhDwDjdyS+dDL7lFyLTTKiXl2APBV1SDXriyvgeTWEcoheNBBBMB7on23IeRJpbJdYUlRjVDfxoW6HfF46MAjqqTpYjphONBudkV3dikVYndSrt3dCfY9GgMAnY2tIk70mRYXNoTk6P0LOuWpnn9BFcHaCm2F+sr0eLUr4sjU8XWJEfahAUW/CcUORr+17LgxyoMG3g3gHBjC/aA+IXjZhWytgeFT0wFPutFCfWwDx0nekVQDIm2TouG63h1k+TCvpojjCv3y+flmSX0rHyfy1wu6EZ1C9nXRgPSrOxMzOt8GRjYjGoz+hAAAAQ3RSTlMB/B0JEg4JDwYFJhktFRsWv8eP/v4rqunZrurJ/tlH/NgOJzuwtfn9ICte/P/////////////////////////////+pJeX1gAAARVJREFUGNNjYGDgZGbR0uDl0+RTZOZkAAN2rjWrN6hrqymBBdjFXeSclq9dt8pvan8FFws7A090UrHbpBXrV06e0FXrzcXCEBLp4KBTN8Vzup9Pc0PHTCaGYBtb+1xX92m9nfWN3f6LeRis9e3s0vLKa3p8mnxnL1uowqBram9rk1FUVt3i5bvEf5EBQ1BEjEmyY3ahh1frxFnz585jMDE2s0x0TM3JL/Fo956zdAGDWJizWWyCtXuWZ2llW98MVQbRwFBjS/14i5TMApcqZ0ZlBlYhER0dfXM9RoN0Vx15BTYGVn4BA6vwKHPTOCsZN1l2VgYOdhZBYSM9Q0MjRilpJg5uBjYOThanAF1dC10JSSY2Dm4AlEFHSrAQG+QAAAAASUVORK5CYII=");
-} /* end bookmark icon definitions }}} */
+  --ico-firefox: url("firefox.png");
+}
 
 #PlacesToolbarItems .bookmark-item[label="firefox "] {
   background-image:var(--ico-firefox) !important;
@@ -36,6 +36,4 @@ Another lost functionality in Firefox Quantum is the ability to have an add-on c
 }
 ```
 
-Just put the full folder name in that `[label="firefox "]` area.  (TODO: explain how to convert images to base64.)
-
-(The `{{{` and `}}}` trigger folding in vim so you can collapse the disgustingly large blocks of base64 text.)
+Just put the full folder name in that `[label="firefox "]` area and the image (in this case "firefox.png") in the same `chrome` directory that your `userChrome.css` file lives.  (You can also create a subdirectory, e.g. `url("icons/firefox.png")` for `…/chrome/icons/firefox.png`.)
