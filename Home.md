@@ -4,7 +4,7 @@ For now, the tweaks will live here on this wiki and will be divided topically.
 
 Firefox profiles live in different places based on your operating system (see also the [official documentation](https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data#w_finding-your-profile-without-opening-firefox)).
 * Linux: `~/.mozilla/firefox/`
-* Mac OS: `~/Library/Application Support/Mozilla/Firefox/Profiles/`
+* Mac OS: `~/Library/Mozilla/Firefox/Profiles/`<br>or `~/Library/Application Support/Mozilla/Firefox/Profiles/`<br>or `~/Library/Application/Support/Firefox/Profiles/`
 * Windows: `C:\Users\{USERNAME}\AppData\Roaming\Mozilla\Firefox\Profiles\`
 
 The profile directory is contained in the above directory and is named with a random 8-character string, a dot, and then the profile name, such as `mjao7jgs.default`.  Go there and create a sub-directory called `chrome` (which may already exist) and within that, a `userChrome.css` file (which may already exist).
