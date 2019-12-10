@@ -19,6 +19,8 @@ The top of this file (perhaps after some CSS comments), declare the XUL namespac
 @namespace url("http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul");
 ```
 
+**⚠ As of Firefox 69+, you need to enable this mechanism**. Browse to `about:config` (accept the risk if prompted) and search for `toolkit.legacyUserProfileCustomizations.stylesheets` then set it to `true`
+
 Here are a few tweaks that I can't live without:
 * [[Bookmark toolbar tweaks]] on the bookmark toolbar
 * [[Multi-row tabs]]
