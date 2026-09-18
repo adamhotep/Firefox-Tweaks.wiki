@@ -1,3 +1,7 @@
+| ⚠️ Note: This hasn't aged well and I stopped using it years ago. Maybe it'll be a good starting point for somebody interested in revisiting the approach. |
+|---|
+
+
 This does not facilitate perfect functionality the way the [Tab Mix Plus](https://addons.mozilla.org/en-US/firefox/addon/tab-mix-plus) add-on did before Firefox 57 (Firefox Quantum) prevented it, but it's still workable.
 
 Note the caveats below!
