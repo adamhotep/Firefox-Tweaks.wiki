@@ -78,14 +78,9 @@ add-on for easy access.
 }
 ```
 
-See also
-[§Change icons for items in your bookmark toolbar's subfolders](#change-icons-for-items-in-your-bookmark-toolbars-subfolders)
-below.
+### Custom icons for items in your bookmark toolbar's subfolders
 
-
-## Change icons for items in your bookmark toolbar's subfolders
-
-This is a little cumbersome because the variable loses the relative path to your `chrome/icons` directory (and I do not recommend hard-coding the absolute `file:///` path or using remote images). The easiest solution is to use RFC 2397's `data:` ~protocol to define the image inline. For example:
+This is a little cumbersome because the variable loses the relative path to your `chrome/icons` directory (and I do not recommend hard-coding the absolute `file:///` path or using remote images). The best solution is to use [data: URI scheme](https://en.wikipedia.org/wiki/Data_URI_scheme) (RFC 2397) to define the image inline. For example:
 
 ```css
 #PlacesToolbarItems .bookmark-item[label="perforce"] {
@@ -118,13 +113,13 @@ This is a little cumbersome because the variable loses the relative path to your
 | ` 🍔 Food `                | 1              |               1 | 🍔         | normal          |
 | ` 🍔 Food  `               | 1              |               2 | 🍔         | LARGE           |
 | `  🍔 Food`                | 2              |               0 | 📁         | none            |
-| `  🍔 Food `               | 2              |               1 | (custom image, must define) | none |
+| `  🍔 Food `               | 2              |               1 | *(custom image, must define)* | none |
 
 This applies equally to bookmarks directly on the toolbar.
 The example is the same, though the 📁 icon changes to the link target's favicon or else 🌐.
 
 **\***: Do not copy the examples in this table as they will not match.
-Due to Markdown limitations, they use the non-breaking space character (U+00A0, NBSP) instead of spaces.
+Due to Markdown limitations, they use the [non-breaking space](https://en.wikipedia.org/wiki/Non-breaking_space) character (U+00A0, NBSP) instead of spaces.
 
 
 ## Hide from sync
